@@ -1,0 +1,19 @@
+ssh jureca
+
+key
++google key pass
+
+cd /p/project1/training2600/sigursteinsson1/data
+pwd
+ls
+
+cd 2018-03
+
+open jupyter notebook to display the images, then check the local ones for better comparison
+
+# type this while in the data folder
+tree -L 3
+
+show that all neccecary data is in folders
+
+explain that the images contain =< 30% clouds and that is visually clear with the images
